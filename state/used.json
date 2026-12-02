@@ -307,6 +307,28 @@
       "scheduled_for": "2026-12-01T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-01T07:04:19"
+    },
+    {
+      "file": "ia-1959-07-23_Nixons_Moscow_Mission.mp4",
+      "start": 14.3,
+      "video_id": "ROx7Er9OJxg",
+      "title": "Russian Ambassador Menchikov bids farewell to Mr",
+      "hook": "Russian Ambassador Menchikov bids farewell to",
+      "credit": "Footage: Internet Archive \u2014 Nixon's Moscow Mission, 1959/07/23 (public domain) https://archive.org/details/1959-07-23_Nixons_Moscow_Mission",
+      "scheduled_for": "2026-12-02T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-02T07:00:23"
+    },
+    {
+      "file": "ia-1959-07-23_Nixons_Moscow_Mission.mp4",
+      "start": 16.0,
+      "video_id": "Ud0W5lNEKSw",
+      "title": "Russian Ambassador Menchikov bids farewell to Mr",
+      "hook": "Russian Ambassador Menchikov bids farewell to",
+      "credit": "Footage: Internet Archive \u2014 Nixon's Moscow Mission, 1959/07/23 (public domain) https://archive.org/details/1959-07-23_Nixons_Moscow_Mission",
+      "scheduled_for": "2026-12-02T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-02T07:01:33"
     }
   ]
 }
