@@ -329,6 +329,28 @@
       "scheduled_for": "2026-12-02T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-02T07:01:33"
+    },
+    {
+      "file": "ia-OSB-33_Dead_Ringer.mp4",
+      "start": 501.1,
+      "video_id": "fb6teNRgqRk",
+      "title": "Well, when I was 17, I left my hometown",
+      "hook": "Well, when I was 17, I",
+      "credit": "Footage: Internet Archive \u2014 Dead Ringer (public domain) https://archive.org/details/OSB-33_Dead_Ringer",
+      "scheduled_for": "2026-12-03T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-03T07:14:31"
+    },
+    {
+      "file": "ia-Loretta_Young_Show--Big_Little_Lie.mp4",
+      "start": 152.8,
+      "video_id": "mbl6l_zEeOI",
+      "title": "That'll be enough about Doracardiner",
+      "hook": "That'll be enough about Doracardiner",
+      "credit": "Footage: Internet Archive \u2014 The Loretta Young Show: Big Little Lie (public domain) https://archive.org/details/Loretta_Young_Show--Big_Little_Lie",
+      "scheduled_for": "2026-12-03T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-03T07:15:09"
     }
   ]
 }
