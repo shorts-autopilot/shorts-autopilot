@@ -373,6 +373,28 @@
       "scheduled_for": "2026-12-04T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-04T05:53:15"
+    },
+    {
+      "file": "ia-1961-08-31_Berlin.mp4",
+      "start": 53.8,
+      "video_id": "qSWysr0xM8E",
+      "title": "Daily the harassment by the East Germans goes",
+      "hook": "Daily the harassment by the East",
+      "credit": "Footage: Internet Archive \u2014 Berlin, 1961/08/31 (public domain) https://archive.org/details/1961-08-31_Berlin",
+      "scheduled_for": "2026-12-05T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-05T05:48:55"
+    },
+    {
+      "file": "ia-1967-03-03_Airbase_Shelled.mp4",
+      "start": 17.8,
+      "video_id": "jF8DHe-EbOM",
+      "title": "200 homes in a village nearby were level",
+      "hook": "200 homes in a village nearby",
+      "credit": "Footage: Internet Archive \u2014 Airbase Shelled. Soviet Rockets Used In Attack, 1967/03/03 (public domain) https://archive.org/details/1967-03-03_Airbase_Shelled",
+      "scheduled_for": "2026-12-05T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-05T05:49:42"
     }
   ]
 }
