@@ -395,6 +395,28 @@
       "scheduled_for": "2026-12-05T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-05T05:49:42"
+    },
+    {
+      "file": "ia-Secretof1955.mp4",
+      "start": 150.9,
+      "video_id": "77TGPuBk2LQ",
+      "title": "England's socialist leaders promise that there would be no",
+      "hook": "England's socialist leaders promise that there",
+      "credit": "Footage: Fotovox, Inc. \u2014 Secret of American Production, The (public domain) https://archive.org/details/Secretof1955",
+      "scheduled_for": "2026-12-06T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-06T05:50:35"
+    },
+    {
+      "file": "ia-WeDriver1936.mp4",
+      "start": 227.9,
+      "video_id": "98y5zE8xxSI",
+      "title": "You won't be able to stop soon enough",
+      "hook": "You won't be able to stop",
+      "credit": "Footage: Handy (Jam) Organization \u2014 We Drivers (1935 edition) (public domain) https://archive.org/details/WeDriver1936",
+      "scheduled_for": "2026-12-06T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-06T05:51:07"
     }
   ]
 }
