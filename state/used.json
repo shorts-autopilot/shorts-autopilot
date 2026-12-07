@@ -417,6 +417,28 @@
       "scheduled_for": "2026-12-06T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-06T05:51:07"
+    },
+    {
+      "file": "ia-1962-11-01_Missile_Bases.mp4",
+      "start": 23.8,
+      "video_id": "1z5vgkzL7X4",
+      "title": "I was reliably informed that the dismantling of the missiles",
+      "hook": "I was reliably informed that the",
+      "credit": "Footage: Internet Archive \u2014 Missile Bases. Castro Balks At U.N. Team, 1962/11/01 (public domain) https://archive.org/details/1962-11-01_Missile_Bases",
+      "scheduled_for": "2026-12-07T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-07T05:57:44"
+    },
+    {
+      "file": "ia-1933-04-06_Commander_Describes_Akron_Tra.mp4",
+      "start": 44.0,
+      "video_id": "5POGFzL8kPY",
+      "title": "Indication of being near the center of the storm",
+      "hook": "Indication of being near the center",
+      "credit": "Footage: Internet Archive \u2014 Commander Describes Akron Tragedy While Navy Search Goes On 1933/04/06 (public domain) https://archive.org/details/1933-04-06_Commander_Describes_Akron_Tragedy",
+      "scheduled_for": "2026-12-07T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-07T05:58:28"
     }
   ]
 }
