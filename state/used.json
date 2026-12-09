@@ -461,6 +461,28 @@
       "scheduled_for": "2026-12-08T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-08T05:51:08"
+    },
+    {
+      "file": "ia-1945-06-28_San_Francisco_Parley_Ends.mp4",
+      "start": 142.7,
+      "video_id": "9yJ9k88YIIk",
+      "title": "This new structure of peace is rising upon strong foundations",
+      "hook": "This new structure of peace is",
+      "credit": "Footage: Internet Archive \u2014 San Francisco Parley Ends, 1945/06/28 (public domain) https://archive.org/details/1945-06-28_San_Francisco_Parley_Ends",
+      "scheduled_for": "2026-12-09T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-09T06:42:50"
+    },
+    {
+      "file": "ia-1945-06-28_San_Francisco_Parley_Ends.mp4",
+      "start": 99.7,
+      "video_id": "-8C_6xIOfWM",
+      "title": "Millions now living will surely die",
+      "hook": "Millions now living will surely die",
+      "credit": "Footage: Internet Archive \u2014 San Francisco Parley Ends, 1945/06/28 (public domain) https://archive.org/details/1945-06-28_San_Francisco_Parley_Ends",
+      "scheduled_for": "2026-12-09T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-09T06:43:40"
     }
   ]
 }
