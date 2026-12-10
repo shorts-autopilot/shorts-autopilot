@@ -483,6 +483,28 @@
       "scheduled_for": "2026-12-09T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-09T06:43:40"
+    },
+    {
+      "file": "ia-Photogra1946.mp4",
+      "start": 297.4,
+      "video_id": "TF_0vofhSVQ",
+      "title": "This also is true of theatrical motion picture production",
+      "hook": "This also is true of theatrical",
+      "credit": "Footage: Holmes (Burton) Films, Inc. \u2014 Photography (public domain) https://archive.org/details/Photogra1946",
+      "scheduled_for": "2026-12-10T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-10T06:38:42"
+    },
+    {
+      "file": "ia-Preventi1940.mp4",
+      "start": 151.4,
+      "video_id": "YY_8bJgPhrY",
+      "title": "The public drinking cup is a favorite means of travel",
+      "hook": "The public drinking cup is a",
+      "credit": "Footage: National Motion Picture Company \u2014 Preventing the Spread of Disease (public domain) https://archive.org/details/Preventi1940",
+      "scheduled_for": "2026-12-10T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-10T06:39:23"
     }
   ]
 }
