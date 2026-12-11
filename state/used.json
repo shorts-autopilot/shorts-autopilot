@@ -505,6 +505,28 @@
       "scheduled_for": "2026-12-10T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-10T06:39:23"
+    },
+    {
+      "file": "ia-life_of_riley_-_2x13_-_riley_the_worrier.mp4",
+      "start": 0.9,
+      "video_id": "ZctmkXDICMY",
+      "title": "In the light of Riley",
+      "hook": "In the light of Riley",
+      "credit": "Footage: Internet Archive \u2014 Riley The Worrier (public domain) https://archive.org/details/life_of_riley_-_2x13_-_riley_the_worrier",
+      "scheduled_for": "2026-12-11T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-11T06:27:27"
+    },
+    {
+      "file": "ia-the-simpsons-some-enchanted-evening-pilo.mp4",
+      "start": 7.4,
+      "video_id": "u4gaOY_3oE0",
+      "title": "This is my favorite time of the day",
+      "hook": "This is my favorite time of",
+      "credit": "Footage: 20th Century Television Animation, Disney and Matt Groening \u2014 The Simpsons - Some Enchanted Evening (Pilot Episode) (public domain) https://archive.org/details/the-simpsons-some-enchanted-evening-pilot-episode",
+      "scheduled_for": "2026-12-11T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-11T06:28:47"
     }
   ]
 }
