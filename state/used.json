@@ -538,6 +538,28 @@
       "scheduled_for": "2026-12-13T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-13T06:55:15"
+    },
+    {
+      "file": "wc-204650143.webm",
+      "start": 324.0,
+      "video_id": "IfN2_kQrb1U",
+      "title": "So we had a good meeting",
+      "hook": "So we had a good meeting",
+      "credit": "Footage: clintonlibrary42 \u2014 President Clinton's 108th News Conference w PM Bruton of Ireland (1995) (Public domain) https://commons.wikimedia.org/wiki/File%3APresident_Clinton%27s_108th_News_Conference_w_PM_Bruton_of_Ireland_%281995%29.webm",
+      "scheduled_for": "2026-12-14T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-14T06:53:36"
+    },
+    {
+      "file": "wc-204641502.webm",
+      "start": 123.5,
+      "video_id": "Kh3FZQcCXAY",
+      "title": "On this day, as we remember the sacrifice",
+      "hook": "On this day, as we remember",
+      "credit": "Footage: clintonlibrary42 \u2014 Pres. Clinton's Press Conference w South Korean Pres. (1995) (Public domain) https://commons.wikimedia.org/wiki/File%3APres._Clinton%27s_Press_Conference_w_South_Korean_Pres._%281995%29.webm",
+      "scheduled_for": "2026-12-14T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-14T06:54:11"
     }
   ]
 }
