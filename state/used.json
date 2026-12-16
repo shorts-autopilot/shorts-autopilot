@@ -582,6 +582,28 @@
       "scheduled_for": "2026-12-15T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-15T06:29:05"
+    },
+    {
+      "file": "ia-community_health_in_action.mp4",
+      "start": 115.0,
+      "video_id": "3dS46N0TAjc",
+      "title": "You may feel that your home is safe",
+      "hook": "You may feel that your home",
+      "credit": "Footage: Internet Archive \u2014 Community Health in Action (public domain) https://archive.org/details/community_health_in_action",
+      "scheduled_for": "2026-12-16T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-16T05:45:05"
+    },
+    {
+      "file": "ia-fastax-tion.mp4",
+      "start": 631.9,
+      "video_id": "PzBnTU3NKs4",
+      "title": "These costly elements are carefully prepared for assembly",
+      "hook": "These costly elements are carefully prepared",
+      "credit": "Footage: Internet Archive \u2014 Fastax-tion (public domain) https://archive.org/details/fastax-tion",
+      "scheduled_for": "2026-12-16T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-16T05:45:41"
     }
   ]
 }
