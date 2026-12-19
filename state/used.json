@@ -648,6 +648,28 @@
       "scheduled_for": "2026-12-18T18:45:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-18T05:29:19"
+    },
+    {
+      "file": "ia-1945-07-09_Czechs_Fight_For_Freedom.mp4",
+      "start": 61.5,
+      "video_id": "GKSJYuVAYF8",
+      "title": "The day after the Germans surrendered to the Patriots",
+      "hook": "The day after the Germans surrendered",
+      "credit": "Footage: Internet Archive \u2014 Czechs Fight For Freedom, 1945/07/09 (public domain) https://archive.org/details/1945-07-09_Czechs_Fight_For_Freedom",
+      "scheduled_for": "2026-12-19T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-19T05:21:15"
+    },
+    {
+      "file": "ia-1944-12-07_Allied_Vise_Tightens_On_Rhine.mp4",
+      "start": 96.7,
+      "video_id": "RJztah8NCpA",
+      "title": "Jeeps and trucks used by the French Army",
+      "hook": "Jeeps and trucks used by the",
+      "credit": "Footage: Internet Archive \u2014 Allied Vise Tightens On Rhineland, 1944/12/07 (public domain) https://archive.org/details/1944-12-07_Allied_Vise_Tightens_On_Rhineland",
+      "scheduled_for": "2026-12-19T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-19T05:21:50"
     }
   ]
 }
