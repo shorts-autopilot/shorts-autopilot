@@ -692,6 +692,28 @@
       "scheduled_for": "2026-12-21T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-20T10:30:31"
+    },
+    {
+      "file": "ia-1962-09-13_25_Years_Ago.mp4",
+      "start": 18.3,
+      "video_id": "7FOoc1I9EOU",
+      "title": "From the sea, this was the horrible preview of things",
+      "hook": "From the sea, this was the",
+      "credit": "Footage: Internet Archive \u2014 25 Years Ago, 1962/09/13 (public domain) https://archive.org/details/1962-09-13_25_Years_Ago",
+      "scheduled_for": "2026-12-21T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-21T12:27:29"
+    },
+    {
+      "file": "ia-1955-07-18_At_the_Summit.mp4",
+      "start": 142.4,
+      "video_id": "hohLp4HePY4",
+      "title": "Flaming gasoline was extinguished within three minutes",
+      "hook": "Flaming gasoline was extinguished within three",
+      "credit": "Footage: Internet Archive \u2014 At the Summit, 1955/07/18 (public domain) https://archive.org/details/1955-07-18_At_the_Summit",
+      "scheduled_for": "2026-12-22T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-21T12:28:10"
     }
   ]
 }
