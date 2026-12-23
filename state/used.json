@@ -714,6 +714,28 @@
       "scheduled_for": "2026-12-22T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-21T12:28:10"
+    },
+    {
+      "file": "ia-Attitude1949.mp4",
+      "start": 46.6,
+      "video_id": "TyXkAjU1-EE",
+      "title": "The coach put up",
+      "hook": "The coach put up",
+      "credit": "Footage: Coronet Instructional Films \u2014 Attitudes and Health (public domain) https://archive.org/details/Attitude1949",
+      "scheduled_for": "2026-12-23T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-23T11:57:40"
+    },
+    {
+      "file": "ia-BehindYo1947.mp4",
+      "start": 471.2,
+      "video_id": "DSK6w_-GQes",
+      "title": "And maybe catch a glimpse of the Dean of commentators",
+      "hook": "And maybe catch a glimpse of",
+      "credit": "Footage: National Broadcasting Company (NBC) \u2014 Behind Your Radio Dial: The Story of NBC (public domain) https://archive.org/details/BehindYo1947",
+      "scheduled_for": "2026-12-24T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-23T11:58:22"
     }
   ]
 }
