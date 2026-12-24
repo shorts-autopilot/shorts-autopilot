@@ -736,6 +736,28 @@
       "scheduled_for": "2026-12-24T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-23T11:58:22"
+    },
+    {
+      "file": "ia-1945-12-06_Nazis_Face_War_Crime_Evidence.mp4",
+      "start": 70.2,
+      "video_id": "-7RScVCWURw",
+      "title": "Lieutenant General Lucien Truscott commanding the US Third Army",
+      "hook": "Lieutenant General Lucien Truscott commanding the",
+      "credit": "Footage: Internet Archive \u2014 Nazis Face War Crime Evidence, 1945/12/06 (public domain) https://archive.org/details/1945-12-06_Nazis_Face_War_Crime_Evidence",
+      "scheduled_for": "2026-12-24T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-24T12:00:26"
+    },
+    {
+      "file": "ia-1932-02-04_Pacific_Armada.mp4",
+      "start": 36.6,
+      "video_id": "APx76idvb0I",
+      "title": "And the whole country's buzzing with the rumors about where",
+      "hook": "And the whole country's buzzing with",
+      "credit": "Footage: Internet Archive \u2014 Pacific Armada, 1932/02/04 (public domain) https://archive.org/details/1932-02-04_Pacific_Armada",
+      "scheduled_for": "2026-12-25T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-24T12:01:12"
     }
   ]
 }
