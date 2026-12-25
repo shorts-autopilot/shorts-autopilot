@@ -758,6 +758,28 @@
       "scheduled_for": "2026-12-25T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-24T12:01:12"
+    },
+    {
+      "file": "ia-1947-01-06_80th_Congress_Convenes.mp4",
+      "start": 203.1,
+      "video_id": "uFEGtQacSoY",
+      "title": "The orange is king today, and all Miami turns out",
+      "hook": "The orange is king today, and",
+      "credit": "Footage: Internet Archive \u2014 80th Congress Convenes, 1947/01/06 (public domain) https://archive.org/details/1947-01-06_80th_Congress_Convenes",
+      "scheduled_for": "2026-12-25T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-25T11:52:20"
+    },
+    {
+      "file": "ia-1937-10-04_Hoover_Blasts_Parole_Boards.mp4",
+      "start": 31.0,
+      "video_id": "sxTqNUcoFAc",
+      "title": "We must not for a moment lose sight",
+      "hook": "We must not for a moment",
+      "credit": "Footage: Internet Archive \u2014 G-Man Hoover Blasts Lenient Parole Boards, 1937/10/04 (public domain) https://archive.org/details/1937-10-04_Hoover_Blasts_Parole_Boards",
+      "scheduled_for": "2026-12-26T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-25T11:53:01"
     }
   ]
 }
