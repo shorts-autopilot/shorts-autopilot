@@ -868,6 +868,28 @@
       "scheduled_for": "2026-12-30T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-29T13:38:59"
+    },
+    {
+      "file": "ia-RadioatW1944.mp4",
+      "start": 410.7,
+      "video_id": "LUk0zB-khW8",
+      "title": "I'm mailing it home to you and mother",
+      "hook": "I'm mailing it home to you",
+      "credit": "Footage: Ganz (William J.) Co. \u2014 Radio at War (public domain) https://archive.org/details/RadioatW1944",
+      "scheduled_for": "2026-12-30T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-30T12:30:28"
+    },
+    {
+      "file": "ia-RadioatW1944.mp4",
+      "start": 681.5,
+      "video_id": "w-WKx4I5Zhc",
+      "title": "East Point, one right, two short",
+      "hook": "East Point, one right, two short",
+      "credit": "Footage: Ganz (William J.) Co. \u2014 Radio at War (public domain) https://archive.org/details/RadioatW1944",
+      "scheduled_for": "2026-12-31T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-30T12:31:53"
     }
   ]
 }
