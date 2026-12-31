@@ -890,6 +890,28 @@
       "scheduled_for": "2026-12-31T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-30T12:31:53"
+    },
+    {
+      "file": "ia-DeSoto7.mp4",
+      "start": 28.8,
+      "video_id": "3RTWzEWpwsk",
+      "title": "My Disoto is fun to drive, even in heavy traffic",
+      "hook": "My Disoto is fun to drive",
+      "credit": "Footage: Internet Archive \u2014 Classic Car Commercial: ''Movie Star'' DeSoto Commercial (public domain) https://archive.org/details/DeSoto7",
+      "scheduled_for": "2026-12-31T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-31T12:58:17"
+    },
+    {
+      "file": "ia-sheriffOfCochise-HusbandAndWife1957forma.mp4",
+      "start": 675.3,
+      "video_id": "upMUTeKWDxI",
+      "title": "There alone, charity patient",
+      "hook": "There alone, charity patient",
+      "credit": "Footage: Internet Archive \u2014 ''Sheriff of Cochise'' - Husband and Wife (1957) (Format: iPod) (public domain) https://archive.org/details/sheriffOfCochise-HusbandAndWife1957formatIpod",
+      "scheduled_for": "2027-01-01T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2026-12-31T12:58:46"
     }
   ]
 }
