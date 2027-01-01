@@ -912,6 +912,28 @@
       "scheduled_for": "2027-01-01T09:15:00+00:00",
       "size": "1080x1920",
       "at": "2026-12-31T12:58:46"
+    },
+    {
+      "file": "ia-1946-09-17_Air_Victims_Come_Home.mp4",
+      "start": 17.6,
+      "video_id": "ymfDRmaI2zw",
+      "title": "These heroes killed when driven to earth by martial -titos",
+      "hook": "These heroes killed when driven to",
+      "credit": "Footage: Internet Archive \u2014 Air Victims Come Home, 1946/09/17 (public domain) https://archive.org/details/1946-09-17_Air_Victims_Come_Home",
+      "scheduled_for": "2027-01-01T18:45:00+00:00",
+      "size": "1080x1920",
+      "at": "2027-01-01T13:18:18"
+    },
+    {
+      "file": "ia-1959-03-19_Project_Argus.mp4",
+      "start": 9.6,
+      "video_id": "gjrPximv3wA",
+      "title": "The time last fall, this may have been one",
+      "hook": "The time last fall, this may",
+      "credit": "Footage: Internet Archive \u2014 Project Argus 'Greatest Experiment': 3 A-Blasts In Space, 1959/03/19 (public domain) https://archive.org/details/1959-03-19_Project_Argus",
+      "scheduled_for": "2027-01-02T09:15:00+00:00",
+      "size": "1080x1920",
+      "at": "2027-01-01T13:19:20"
     }
   ]
 }
